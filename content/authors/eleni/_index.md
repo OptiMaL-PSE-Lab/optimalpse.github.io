@@ -65,7 +65,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Masters' Students
+  - Previous Masters' Students by Research
 ---
 
 Eleni is an MSc student in Digital Chemistry with AI and Automation at Imperial, whose thesis explores how Pareto-front-guided search can be used for multi-objective molecular optimization in drug discovery. During her time with us, she has worked on SMILES-based variational autoencoders and multi-objective Bayesian optimization to navigate chemical space. Beyond research, she enjoys drawing, board games, and video games.

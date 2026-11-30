@@ -795,3 +795,17 @@ caption {
   background: #16213e;
   border-left-color: #6e8efb;
 }
+// Compact cards (half-size photos, more per row) for groups listed in
+// `small_photo_groups` on the People page.
+.people-widget .people-person-small {
+  flex: 0 0 50%;
+  max-width: 50%;
+  .avatar { max-width: 75px; }
+  .portrait-title h2 { font-size: .85rem; margin-top: 10px; }
+}
+@media (min-width: 576px) {
+  .people-widget .col-sm-auto.people-person-small { flex: 0 0 20%; max-width: 20%; }
+}
+@media (min-width: 992px) {
+  .people-widget .col-sm-auto.people-person-small { flex: 0 0 12.5%; max-width: 12.5%; }
+}

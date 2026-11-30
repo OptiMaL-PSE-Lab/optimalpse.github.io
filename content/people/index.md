@@ -18,6 +18,11 @@ sections:
           - Administration
           - Alumni
           - Masters' Students
+          - Previous Masters' Students by Research
+          - Visitors
+      # Groups shown with half-size photos.
+      small_photo_groups:
+          - Previous Masters' Students by Research
           - Visitors
       sort_by: Params.last_name
       sort_ascending: true

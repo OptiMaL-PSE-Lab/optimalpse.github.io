@@ -26,6 +26,7 @@
 
   {{ range $block.content.user_groups }}
     {{ $group := . }}
+    {{ $small := in ($block.content.small_photo_groups | default slice) $group }}
     {{ $query := where (where site.Pages "Section" "authors") ".Params.user_groups" "intersect" (slice .) }}
 
     {{/* Sort */}}
@@ -48,7 +49,7 @@
       {{ with site.GetPage (printf "/authors/%s" (path.Base .File.Dir)) }}
         {{ $link = .RelPermalink }}
       {{ end }}
-      <div class="col-12 col-sm-auto people-person">
+      <div class="col-12 col-sm-auto people-person{{ if $small }} people-person-small{{ end }}">
         {{ $src := "" }}
         {{ if site.Params.features.avatar.gravatar }}
           {{ $src = printf "https://s.gravatar.com/avatar/%s?s=150" (md5 .Params.email) }}

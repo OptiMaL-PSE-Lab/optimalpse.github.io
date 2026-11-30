@@ -47,7 +47,7 @@ email: ''
 
 # Organizational groups that you belong to (for People widget)
 user_groups:
-  - Visitors
+  - Previous Masters' Students by Research
 ---
 
 Roberto is a BEng student, visiting from Universidad Nacional Autónoma de México (UNAM). His Bachelors' project investigates Reinforcement Learning techniques applied to scheduling and control problems on complex chemical processes. In his spare time, Roberto enjoys going to the gym and drinking different coffees.

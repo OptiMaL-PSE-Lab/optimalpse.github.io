@@ -69,6 +69,7 @@ email: ''
 #   Administration
 #   Alumni
 #   Masters' Students
+#   Previous Masters' Students by Research
 #   Visitors
 user_groups:
   - PhD Students
